@@ -1,5 +1,3 @@
-Here’s your full README content with proper Markdown formatting preserved — you can copy this directly into your README.md file:
-
 # Mini Kita — AI-Native Loan Underwriting MVP
 
 Mini Kita is an AI-powered underwriting and financial document analysis system inspired by modern fintech infrastructure platforms like Kita.
